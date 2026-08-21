@@ -1,0 +1,76 @@
+{
+  "name": "EaRequest",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "deal_code": {
+      "type": "string",
+      "title": "C\u00f3digo"
+    },
+    "deal_title": {
+      "type": "string",
+      "title": "T\u00edtulo"
+    },
+    "company_name": {
+      "type": "string",
+      "title": "Empresa"
+    },
+    "kind": {
+      "type": "string",
+      "title": "Tipo de solicita\u00e7\u00e3o",
+      "enum": [
+        "devolucao",
+        "aprovacao_layout",
+        "info_adicional",
+        "proposta_custos",
+        "direcionamento"
+      ],
+      "default": "devolucao"
+    },
+    "requested_activities": {
+      "type": "string",
+      "title": "Atividades solicitadas (separadas por v\u00edrgula)"
+    },
+    "from_lane": {
+      "type": "string",
+      "title": "Raia de origem"
+    },
+    "requester": {
+      "type": "string",
+      "title": "Solicitante"
+    },
+    "assignee": {
+      "type": "string",
+      "title": "Pend\u00eancia de"
+    },
+    "message": {
+      "type": "string",
+      "title": "Mensagem"
+    },
+    "response": {
+      "type": "string",
+      "title": "Resposta"
+    },
+    "responded_by": {
+      "type": "string",
+      "title": "Respondido por"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "pendente",
+        "respondida",
+        "concluida"
+      ],
+      "default": "pendente"
+    }
+  },
+  "required": [
+    "deal_id",
+    "kind"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "DealActivity",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Neg\u00f3cio"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "nota",
+        "email",
+        "ligacao",
+        "whatsapp",
+        "proposta",
+        "reuniao",
+        "visita"
+      ],
+      "default": "nota",
+      "title": "Tipo"
+    },
+    "subject": {
+      "type": "string",
+      "title": "Assunto"
+    },
+    "content": {
+      "type": "string",
+      "title": "Conte\u00fado"
+    },
+    "author": {
+      "type": "string",
+      "title": "Autor"
+    },
+    "responsible": {
+      "type": "string",
+      "title": "Respons\u00e1veis"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Prazo"
+    },
+    "due_time": {
+      "type": "string",
+      "title": "Hor\u00e1rio"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "aberta",
+        "finalizada"
+      ],
+      "default": "finalizada",
+      "title": "Status"
+    }
+  },
+  "required": [
+    "deal_id",
+    "content"
+  ]
+}

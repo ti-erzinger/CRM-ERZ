@@ -1,0 +1,30 @@
+{
+  "name": "AccountInfo",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "title": "Nome da Empresa"
+    },
+    "cnpj": {
+      "type": "string",
+      "title": "CNPJ"
+    },
+    "address": {
+      "type": "string",
+      "title": "Endere\u00e7o"
+    },
+    "logo_url": {
+      "type": "string",
+      "title": "URL do Logotipo"
+    },
+    "version": {
+      "type": "string",
+      "title": "Vers\u00e3o",
+      "default": "1.0.0"
+    }
+  },
+  "required": [
+    "company_name"
+  ]
+}

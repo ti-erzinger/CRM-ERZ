@@ -1,0 +1,48 @@
+{
+  "name": "EquipmentSheet",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Equipamento"
+    },
+    "models": {
+      "type": "string",
+      "title": "Modelos / configura\u00e7\u00f5es (JSON)",
+      "default": "[]"
+    },
+    "proposal_description": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o do equipamento (caixa lateral na proposta)",
+      "default": ""
+    },
+    "proposal_main_image": {
+      "type": "string",
+      "title": "Foto principal (ao lado da descri\u00e7\u00e3o)",
+      "default": ""
+    },
+    "proposal_gallery": {
+      "type": "string",
+      "title": "Fotos ilustrativas (JSON de URLs)",
+      "default": "[]"
+    },
+    "proposal_tech_rows": {
+      "type": "string",
+      "title": "Linhas da tabela Dados T\u00e9cnicos na proposta (JSON)",
+      "default": "[]"
+    },
+    "proposal_constructive_items": {
+      "type": "string",
+      "title": "Caracter\u00edsticas Construtivas (lista bullet \u2014 HTML)",
+      "default": ""
+    },
+    "sort_order": {
+      "type": "number",
+      "title": "Ordem",
+      "default": 0
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

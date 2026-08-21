@@ -1,0 +1,194 @@
+{
+  "name": "Deal",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "title": "C\u00f3digo do Neg\u00f3cio"
+    },
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo"
+    },
+    "company_id": {
+      "type": "string",
+      "title": "Empresa"
+    },
+    "company_name": {
+      "type": "string",
+      "title": "Nome da Empresa"
+    },
+    "contact_id": {
+      "type": "string",
+      "title": "Contato Principal"
+    },
+    "contact_name": {
+      "type": "string",
+      "title": "Nome do Contato"
+    },
+    "value": {
+      "type": "number",
+      "title": "Valor (R$)"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "leads",
+        "viabilidade_tecnica",
+        "preparacao_proposta",
+        "viabilidade_comercial",
+        "negociacao_final",
+        "forecast",
+        "venda",
+        "perdido",
+        "layout",
+        "quick_win_layout",
+        "dimensionamento",
+        "custos",
+        "quick_win_custos",
+        "custos_eletricos",
+        "prep_docs_eng",
+        "refinamento_custos"
+      ],
+      "default": "leads",
+      "title": "Etapa"
+    },
+    "commercial_stage": {
+      "type": "string",
+      "enum": [
+        "leads",
+        "viabilidade_tecnica",
+        "preparacao_proposta",
+        "viabilidade_comercial",
+        "negociacao_final",
+        "forecast",
+        "venda",
+        "perdido"
+      ],
+      "title": "Classifica\u00e7\u00e3o Comercial (posi\u00e7\u00e3o no funil de vendas)"
+    },
+    "funnel_id": {
+      "type": "string",
+      "title": "Funil",
+      "default": "vendas"
+    },
+    "owner": {
+      "type": "string",
+      "title": "Respons\u00e1vel"
+    },
+    "expected_close_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Previs\u00e3o de Fechamento"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data de In\u00edcio"
+    },
+    "lead_id": {
+      "type": "string",
+      "title": "Lead de Origem"
+    },
+    "project_id": {
+      "type": "string",
+      "title": "Projeto de Engenharia"
+    },
+    "solution": {
+      "type": "string",
+      "title": "Solu\u00e7\u00e3o"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es"
+    },
+    "opportunity_type": {
+      "type": "string",
+      "title": "Tipo de Oportunidade"
+    },
+    "deal_modality": {
+      "type": "string",
+      "title": "Modalidade de Neg\u00f3cio"
+    },
+    "win_reason": {
+      "type": "string",
+      "title": "Motivo do Ganho"
+    },
+    "opportunity_source": {
+      "type": "string",
+      "title": "Origem da Oportunidade"
+    },
+    "loss_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data da Perda"
+    },
+    "loss_reason": {
+      "type": "string",
+      "title": "Motivo da Perda"
+    },
+    "loss_notes": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o da Perda"
+    },
+    "win_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data do Ganho"
+    },
+    "win_notes": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o do Ganho"
+    },
+    "products": {
+      "type": "string",
+      "title": "Produtos Vinculados (JSON de IDs)"
+    },
+    "complexity": {
+      "type": "number",
+      "title": "Complexidade (0-5)",
+      "default": 0
+    },
+    "is_priority": {
+      "type": "boolean",
+      "title": "Bandeira Prioridade",
+      "default": false
+    },
+    "is_target": {
+      "type": "boolean",
+      "title": "Bandeira Target",
+      "default": false
+    },
+    "ea_request_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data de Solicita\u00e7\u00e3o (EA)"
+    },
+    "ea_layout_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Entrega do Layout (EA)"
+    },
+    "ea_cost_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Entrega de Custos (EA)"
+    },
+    "ea_activity_status": {
+      "type": "string",
+      "enum": [
+        "nao_iniciado",
+        "em_andamento",
+        "pausado",
+        "aguardando_orcamento",
+        "concluido"
+      ],
+      "default": "nao_iniciado",
+      "title": "Status da Atividade (EA)"
+    }
+  },
+  "required": [
+    "title",
+    "stage"
+  ]
+}

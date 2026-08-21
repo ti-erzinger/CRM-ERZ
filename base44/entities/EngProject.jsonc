@@ -1,0 +1,79 @@
+{
+  "name": "EngProject",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo"
+    },
+    "deal_id": {
+      "type": "string",
+      "title": "Neg\u00f3cio de Origem"
+    },
+    "company_id": {
+      "type": "string",
+      "title": "Empresa"
+    },
+    "company_name": {
+      "type": "string",
+      "title": "Nome da Empresa"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "layout",
+        "quick_win_layout",
+        "dimensionamento",
+        "custos",
+        "quick_win_custos",
+        "custos_eletricos",
+        "prep_docs_eng",
+        "refinamento_custos"
+      ],
+      "default": "layout",
+      "title": "Raia (Etapa)"
+    },
+    "activity_status": {
+      "type": "string",
+      "enum": [
+        "nao_iniciado",
+        "em_andamento",
+        "pausado",
+        "aguardando_orcamento",
+        "concluido",
+        "prioridade",
+        "target",
+        "prazo_vencido"
+      ],
+      "default": "nao_iniciado",
+      "title": "Status da Atividade"
+    },
+    "manager": {
+      "type": "string",
+      "title": "Gerente de Projeto"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "title": "In\u00edcio"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Prazo"
+    },
+    "description": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o"
+    },
+    "progress": {
+      "type": "number",
+      "title": "Progresso (%)",
+      "default": 0
+    }
+  },
+  "required": [
+    "title",
+    "status"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "ProjectEquipment",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "line_id": {
+      "type": "string",
+      "title": "Linha"
+    },
+    "equipment_type": {
+      "type": "string",
+      "title": "Equipamento"
+    },
+    "model": {
+      "type": "string",
+      "title": "Modelo / Configura\u00e7\u00e3o"
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Quantidade",
+      "default": 1
+    },
+    "specs": {
+      "type": "string",
+      "title": "Respostas dos componentes (JSON)",
+      "default": "{}"
+    },
+    "optional_items": {
+      "type": "string",
+      "title": "Componentes com custo separado (JSON)",
+      "default": "[]"
+    },
+    "components_snapshot": {
+      "type": "string",
+      "title": "Snapshot da ficha t\u00e9cnica na revis\u00e3o (JSON de modelos+componentes)",
+      "default": ""
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es adicionais"
+    },
+    "sort_order": {
+      "type": "number",
+      "title": "Ordem",
+      "default": 0
+    }
+  },
+  "required": [
+    "deal_id",
+    "equipment_type"
+  ]
+}

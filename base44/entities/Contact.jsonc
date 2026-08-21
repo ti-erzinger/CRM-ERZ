@@ -1,0 +1,54 @@
+{
+  "name": "Contact",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefone"
+    },
+    "position": {
+      "type": "string",
+      "title": "Cargo"
+    },
+    "company_id": {
+      "type": "string",
+      "title": "Empresa"
+    },
+    "company_name": {
+      "type": "string",
+      "title": "Nome da Empresa"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria",
+      "default": ""
+    },
+    "responsible": {
+      "type": "string",
+      "title": "Respons\u00e1vel",
+      "default": ""
+    },
+    "ranking": {
+      "type": "number",
+      "title": "Ranking (0-5)",
+      "default": 0
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es"
+    }
+  },
+  "required": [
+    "name",
+    "email"
+  ]
+}

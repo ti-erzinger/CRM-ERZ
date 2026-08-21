@@ -1,0 +1,65 @@
+{
+  "name": "ProjectRevision",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "revision": {
+      "type": "string",
+      "title": "Revis\u00e3o (00, 01, ...)"
+    },
+    "snapshot": {
+      "type": "string",
+      "title": "Snapshot dos dados (JSON)",
+      "default": "{}"
+    },
+    "changes": {
+      "type": "string",
+      "title": "Pontos revisados (JSON)",
+      "default": "[]"
+    },
+    "has_critical": {
+      "type": "boolean",
+      "title": "Cont\u00e9m ponto cr\u00edtico de projeto",
+      "default": false
+    },
+    "approval_status": {
+      "type": "string",
+      "title": "Aprova\u00e7\u00e3o da EA",
+      "enum": [
+        "nao_aplicavel",
+        "pendente",
+        "aprovada",
+        "reprovada"
+      ],
+      "default": "nao_aplicavel"
+    },
+    "approval_notes": {
+      "type": "string",
+      "title": "Parecer da EA"
+    },
+    "approved_by": {
+      "type": "string",
+      "title": "Avaliado por"
+    },
+    "notified": {
+      "type": "string",
+      "title": "Respons\u00e1veis notificados"
+    },
+    "author": {
+      "type": "string",
+      "title": "Autor"
+    },
+    "reopened": {
+      "type": "boolean",
+      "title": "Dados reabertos para edi\u00e7\u00e3o",
+      "default": false
+    }
+  },
+  "required": [
+    "deal_id",
+    "revision"
+  ]
+}

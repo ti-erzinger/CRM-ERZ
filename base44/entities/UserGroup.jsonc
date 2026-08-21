@@ -1,0 +1,32 @@
+{
+  "name": "UserGroup",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome do Grupo"
+    },
+    "permissions": {
+      "type": "array",
+      "title": "Permiss\u00f5es de M\u00f3dulo",
+      "items": {
+        "type": "string",
+        "enum": [
+          "marketing",
+          "crm",
+          "engenharia",
+          "config"
+        ]
+      },
+      "default": []
+    },
+    "color": {
+      "type": "string",
+      "title": "Cor do Grupo",
+      "default": "#006341"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

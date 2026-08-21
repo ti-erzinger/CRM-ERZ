@@ -1,0 +1,110 @@
+{
+  "name": "Company",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "cnpj": {
+      "type": "string",
+      "title": "CNPJ"
+    },
+    "legal_name": {
+      "type": "string",
+      "title": "Raz\u00e3o Social"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria",
+      "enum": [
+        "cliente_em_potencial",
+        "cliente_ativo",
+        "cliente_recorrente",
+        "prospecto_frio",
+        "parceiro",
+        "ex_cliente"
+      ],
+      "default": "cliente_em_potencial"
+    },
+    "origin": {
+      "type": "string",
+      "title": "Origem",
+      "enum": [
+        "vendedor",
+        "indicacao_representante",
+        "indicacao_cliente",
+        "site",
+        "evento",
+        "linkedin",
+        "google",
+        "outro"
+      ]
+    },
+    "sector": {
+      "type": "string",
+      "title": "Setor"
+    },
+    "owner": {
+      "type": "string",
+      "title": "Respons\u00e1vel"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "Email"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefone"
+    },
+    "website": {
+      "type": "string",
+      "title": "Website"
+    },
+    "social_media": {
+      "type": "string",
+      "title": "Redes Sociais"
+    },
+    "postal_code": {
+      "type": "string",
+      "title": "CEP"
+    },
+    "city": {
+      "type": "string",
+      "title": "Cidade"
+    },
+    "state": {
+      "type": "string",
+      "title": "Estado"
+    },
+    "country": {
+      "type": "string",
+      "title": "Pa\u00eds",
+      "default": "Brasil"
+    },
+    "ranking": {
+      "type": "number",
+      "title": "Ranking (0-3)",
+      "default": 0
+    },
+    "industry": {
+      "type": "string",
+      "title": "Segmento"
+    },
+    "size": {
+      "type": "string",
+      "title": "Porte",
+      "enum": [
+        "micro",
+        "pequena",
+        "media",
+        "grande"
+      ],
+      "default": "media"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "AppUser",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "title": "ID do Usu\u00e1rio (Base44)"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "title": "E-mail"
+    },
+    "display_name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "group_id": {
+      "type": "string",
+      "title": "Grupo"
+    },
+    "group_name": {
+      "type": "string",
+      "title": "Nome do Grupo"
+    },
+    "is_admin": {
+      "type": "boolean",
+      "title": "Administrador",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "title": "Ativo",
+      "default": true
+    },
+    "role": {
+      "type": "string",
+      "title": "Papel",
+      "default": "user"
+    },
+    "position": {
+      "type": "string",
+      "title": "Cargo"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefone"
+    }
+  },
+  "required": [
+    "email"
+  ]
+}

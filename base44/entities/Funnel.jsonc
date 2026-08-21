@@ -1,0 +1,23 @@
+{
+  "name": "Funnel",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome"
+    },
+    "sigla": {
+      "type": "string",
+      "title": "Sigla"
+    },
+    "stages": {
+      "type": "string",
+      "title": "Etapas (JSON)",
+      "default": "[]"
+    }
+  },
+  "required": [
+    "name",
+    "sigla"
+  ]
+}

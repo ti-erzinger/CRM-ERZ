@@ -1,0 +1,37 @@
+{
+  "name": "Proposal",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "content": {
+      "type": "string",
+      "title": "Conte\u00fado (HTML) \u2014 vers\u00e3o curta",
+      "default": ""
+    },
+    "content_file_url": {
+      "type": "string",
+      "title": "Conte\u00fado (HTML) \u2014 arquivo completo quando excede o limite do campo",
+      "default": ""
+    },
+    "items": {
+      "type": "string",
+      "title": "Itens inclu\u00eddos (JSON de chaves)",
+      "default": "[]"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "rascunho",
+        "finalizada"
+      ],
+      "default": "rascunho"
+    }
+  },
+  "required": [
+    "deal_id"
+  ]
+}

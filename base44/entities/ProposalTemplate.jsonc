@@ -1,0 +1,39 @@
+{
+  "name": "ProposalTemplate",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "title": "Chave (identificador \u00fanico)"
+    },
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo do item"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria",
+      "enum": [
+        "capa",
+        "equipamento",
+        "secao",
+        "rodape"
+      ],
+      "default": "equipamento"
+    },
+    "body": {
+      "type": "string",
+      "title": "Texto (use [campo] para vari\u00e1veis)",
+      "default": ""
+    },
+    "sort_order": {
+      "type": "number",
+      "title": "Ordem",
+      "default": 0
+    }
+  },
+  "required": [
+    "key",
+    "title"
+  ]
+}

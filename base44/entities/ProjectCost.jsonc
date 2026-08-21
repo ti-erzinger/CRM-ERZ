@@ -1,0 +1,68 @@
+{
+  "name": "ProjectCost",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "equipment_id": {
+      "type": "string",
+      "title": "Equipamento"
+    },
+    "component": {
+      "type": "string",
+      "title": "Componente (sub-item)",
+      "default": ""
+    },
+    "is_sub_item": {
+      "type": "boolean",
+      "title": "Sub-item (custo separado)",
+      "default": false
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Quantidade",
+      "default": 1
+    },
+    "posto_dp": {
+      "type": "number",
+      "title": "Posto \u2014 DP (h)",
+      "default": 0
+    },
+    "posto_dea": {
+      "type": "number",
+      "title": "Posto \u2014 DEA (h)",
+      "default": 0
+    },
+    "posto_prod": {
+      "type": "number",
+      "title": "Posto \u2014 PROD (h)",
+      "default": 0
+    },
+    "posto_painel": {
+      "type": "number",
+      "title": "Posto \u2014 PAINEL (h)",
+      "default": 0
+    },
+    "posto_mont_ext": {
+      "type": "number",
+      "title": "Posto \u2014 MONT EXT (h)",
+      "default": 0
+    },
+    "service_cost": {
+      "type": "number",
+      "title": "Custo servi\u00e7o unit\u00e1rio (R$)",
+      "default": 0
+    },
+    "material_cost": {
+      "type": "number",
+      "title": "Custo material unit\u00e1rio (R$)",
+      "default": 0
+    }
+  },
+  "required": [
+    "deal_id",
+    "equipment_id"
+  ]
+}

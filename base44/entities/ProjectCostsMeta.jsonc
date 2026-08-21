@@ -1,0 +1,89 @@
+{
+  "name": "ProjectCostsMeta",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "proposal_code": {
+      "type": "string",
+      "title": "Proposta"
+    },
+    "cost_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data"
+    },
+    "eur_rate": {
+      "type": "number",
+      "title": "EUR / BRL",
+      "default": 0
+    },
+    "usd_rate": {
+      "type": "number",
+      "title": "USD / BRL",
+      "default": 0
+    },
+    "rate_dp": {
+      "type": "number",
+      "title": "Valor hora DP (R$)",
+      "default": 340
+    },
+    "rate_dea": {
+      "type": "number",
+      "title": "Valor hora DEA (R$)",
+      "default": 340
+    },
+    "rate_prod": {
+      "type": "number",
+      "title": "Valor hora PROD (R$)",
+      "default": 220
+    },
+    "rate_painel": {
+      "type": "number",
+      "title": "Valor hora PAINEL (R$)",
+      "default": 220
+    },
+    "rate_mont_ext": {
+      "type": "number",
+      "title": "Valor hora MONT EXT (R$)",
+      "default": 300
+    },
+    "reajuste_pct": {
+      "type": "number",
+      "title": "\u00cdndice de reajuste (%)",
+      "default": 6
+    },
+    "sucata_pct": {
+      "type": "number",
+      "title": "\u00cdndice de sucata/insumos (%)",
+      "default": 5
+    },
+    "pricing_state": {
+      "type": "string",
+      "title": "Estado (al\u00edquota de imposto)",
+      "enum": [
+        "RS",
+        "SC",
+        "PR",
+        "SP",
+        "OUTROS"
+      ],
+      "default": "SP"
+    },
+    "markup_inicial": {
+      "type": "number",
+      "title": "Markup inicial (%)",
+      "default": 25
+    },
+    "markup_final": {
+      "type": "number",
+      "title": "Markup final (%)",
+      "default": 15
+    }
+  },
+  "required": [
+    "deal_id"
+  ]
+}

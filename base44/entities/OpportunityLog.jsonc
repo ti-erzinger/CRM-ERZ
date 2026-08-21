@@ -1,0 +1,34 @@
+{
+  "name": "OpportunityLog",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "movimentacao",
+        "comentario",
+        "prazo",
+        "responsavel",
+        "bandeira",
+        "complexidade"
+      ],
+      "title": "Tipo"
+    },
+    "description": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o"
+    },
+    "author": {
+      "type": "string",
+      "title": "Autor"
+    }
+  },
+  "required": [
+    "deal_id",
+    "type"
+  ]
+}

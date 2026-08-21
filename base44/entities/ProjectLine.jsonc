@@ -1,0 +1,172 @@
+{
+  "name": "ProjectLine",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "name": {
+      "type": "string",
+      "title": "Nome da Linha"
+    },
+    "line_type": {
+      "type": "string",
+      "title": "Tipo de Linha"
+    },
+    "sort_order": {
+      "type": "number",
+      "title": "Ordem",
+      "default": 0
+    },
+    "use_project_plant": {
+      "type": "boolean",
+      "title": "Mesma planta do projeto",
+      "default": true
+    },
+    "use_project_segment": {
+      "type": "boolean",
+      "title": "Mesmo segmento do projeto",
+      "default": true
+    },
+    "use_project_part_type": {
+      "type": "boolean",
+      "title": "Mesmo tipo de pe\u00e7as do projeto",
+      "default": true
+    },
+    "use_project_layout": {
+      "type": "boolean",
+      "title": "Mesma revis\u00e3o de layout do projeto",
+      "default": true
+    },
+    "layout_revision": {
+      "type": "string",
+      "title": "Revis\u00e3o do layout da linha (EA)"
+    },
+    "layout_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data da revis\u00e3o do layout (EA)"
+    },
+    "envelope_a": {
+      "type": "number",
+      "title": "Envelope A (mm)"
+    },
+    "envelope_l": {
+      "type": "number",
+      "title": "Envelope L (mm)"
+    },
+    "envelope_c": {
+      "type": "number",
+      "title": "Envelope C (mm)"
+    },
+    "tunnel_a": {
+      "type": "number",
+      "title": "T\u00fanel A (mm)"
+    },
+    "tunnel_l": {
+      "type": "number",
+      "title": "T\u00fanel L (mm)"
+    },
+    "plant_a": {
+      "type": "number",
+      "title": "Planta A (mm)"
+    },
+    "plant_l": {
+      "type": "number",
+      "title": "Planta L (mm)"
+    },
+    "plant_c": {
+      "type": "number",
+      "title": "Planta C (mm)"
+    },
+    "conveyor_capacity": {
+      "type": "number",
+      "title": "Capacidade de carga do transportador (kg/m)"
+    },
+    "speed_min": {
+      "type": "number",
+      "title": "Velocidade m\u00ednima (m/min)"
+    },
+    "speed_avg": {
+      "type": "number",
+      "title": "Velocidade m\u00e9dia (m/min)"
+    },
+    "speed_max": {
+      "type": "number",
+      "title": "Velocidade m\u00e1xima (m/min)"
+    },
+    "load_min": {
+      "type": "number",
+      "title": "Carga m\u00ednima (kg)"
+    },
+    "load_avg": {
+      "type": "number",
+      "title": "Carga m\u00e9dia (kg)"
+    },
+    "load_max": {
+      "type": "number",
+      "title": "Carga m\u00e1xima (kg)"
+    },
+    "material": {
+      "type": "string",
+      "title": "Material a ser processado"
+    },
+    "client_segment": {
+      "type": "string",
+      "title": "Segmento do cliente"
+    },
+    "part_type": {
+      "type": "string",
+      "title": "Tipo de pe\u00e7as / produto do cliente"
+    },
+    "heaviest_envelope": {
+      "type": "number",
+      "title": "Envelope de trabalho mais pesado (kg)"
+    },
+    "max_thickness": {
+      "type": "string",
+      "title": "Maior espessura de chapa ou se\u00e7\u00e3o do fundido (mm)"
+    },
+    "pieces_per_rack": {
+      "type": "number",
+      "title": "Qte. de pe\u00e7as por gancheira"
+    },
+    "weight_per_piece": {
+      "type": "number",
+      "title": "Peso por pe\u00e7a (kg)"
+    },
+    "rack_pitch": {
+      "type": "number",
+      "title": "Passo da gancheira (m)"
+    },
+    "process_max_speed": {
+      "type": "number",
+      "title": "Velocidade m\u00e1x. de processo (m/min)"
+    },
+    "hours_per_shift": {
+      "type": "number",
+      "title": "Horas por turno"
+    },
+    "days_per_month": {
+      "type": "number",
+      "title": "Dias por m\u00eas"
+    },
+    "shifts": {
+      "type": "number",
+      "title": "Quantidade de turnos"
+    },
+    "efficiency": {
+      "type": "number",
+      "title": "Efici\u00eancia (%)"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es da linha"
+    }
+  },
+  "required": [
+    "deal_id",
+    "line_type"
+  ]
+}

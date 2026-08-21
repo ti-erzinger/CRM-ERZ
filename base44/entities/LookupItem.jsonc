@@ -1,0 +1,28 @@
+{
+  "name": "LookupItem",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "title": "Tipo",
+      "enum": [
+        "loss_reason",
+        "client_origin",
+        "client_category",
+        "sector"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "title": "R\u00f3tulo"
+    },
+    "color": {
+      "type": "string",
+      "title": "Cor Hex"
+    }
+  },
+  "required": [
+    "type",
+    "label"
+  ]
+}

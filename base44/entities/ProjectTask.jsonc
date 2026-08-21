@@ -1,0 +1,69 @@
+{
+  "name": "ProjectTask",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "title": "Projeto"
+    },
+    "title": {
+      "type": "string",
+      "title": "T\u00edtulo"
+    },
+    "owner": {
+      "type": "string",
+      "title": "Respons\u00e1vel"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "nao_iniciado",
+        "em_andamento",
+        "concluido",
+        "atrasado",
+        "bloqueado"
+      ],
+      "default": "nao_iniciado",
+      "title": "Status"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "baixa",
+        "media",
+        "alta",
+        "critica"
+      ],
+      "default": "media",
+      "title": "Prioridade"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "title": "In\u00edcio"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Prazo"
+    },
+    "progress": {
+      "type": "number",
+      "title": "Progresso (%)",
+      "default": 0
+    },
+    "dependencies": {
+      "type": "string",
+      "title": "Depend\u00eancias"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es"
+    }
+  },
+  "required": [
+    "project_id",
+    "title",
+    "status"
+  ]
+}

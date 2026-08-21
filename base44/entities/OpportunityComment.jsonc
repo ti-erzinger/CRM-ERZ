@@ -1,0 +1,31 @@
+{
+  "name": "OpportunityComment",
+  "type": "object",
+  "properties": {
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "author": {
+      "type": "string",
+      "title": "Autor"
+    },
+    "content": {
+      "type": "string",
+      "title": "Coment\u00e1rio"
+    },
+    "mentions": {
+      "type": "string",
+      "title": "Direcionar para (nomes separados por v\u00edrgula)"
+    },
+    "section": {
+      "type": "string",
+      "title": "Aba",
+      "default": "discussao_tecnica"
+    }
+  },
+  "required": [
+    "deal_id",
+    "content"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "TimeEntry",
+  "type": "object",
+  "properties": {
+    "person": {
+      "type": "string",
+      "title": "Pessoa"
+    },
+    "entry_date": {
+      "type": "string",
+      "format": "date",
+      "title": "Data"
+    },
+    "activity": {
+      "type": "string",
+      "title": "Atividade",
+      "enum": [
+        "custos",
+        "layout",
+        "dimensionamento",
+        "suporte_externo",
+        "suporte_interno",
+        "atividade_nao_produtiva",
+        "atividade_pos_fechamento",
+        "ausencia"
+      ],
+      "default": "custos"
+    },
+    "deal_id": {
+      "type": "string",
+      "title": "Oportunidade"
+    },
+    "deal_code": {
+      "type": "string",
+      "title": "C\u00f3digo da Oportunidade"
+    },
+    "client_name": {
+      "type": "string",
+      "title": "Cliente"
+    },
+    "revision_layout": {
+      "type": "string",
+      "title": "Revis\u00e3o Layout"
+    },
+    "revision_costs": {
+      "type": "string",
+      "title": "Revis\u00e3o Custos"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Observa\u00e7\u00f5es"
+    },
+    "start_time": {
+      "type": "string",
+      "title": "Hor\u00e1rio Inicial"
+    },
+    "end_time": {
+      "type": "string",
+      "title": "Hor\u00e1rio Final"
+    },
+    "support_internal_min": {
+      "type": "number",
+      "title": "Suporte Interno (min)",
+      "default": 0
+    },
+    "support_external_min": {
+      "type": "number",
+      "title": "Suporte Externo (min)",
+      "default": 0
+    }
+  },
+  "required": [
+    "entry_date"
+  ]
+}
