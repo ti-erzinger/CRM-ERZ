@@ -14,9 +14,10 @@
  * usada pelo backend local de desenvolvimento.
  */
 import { newId, queryRows } from '../dev-backend/query.mjs';
-import { buildSeed, DEV_USER } from '../dev-backend/seed.mjs';
+import { buildSeed, DEV_USER, SEED_VERSION } from '../dev-backend/seed.mjs';
 
 const KEY = 'erzinger_standalone_db';
+const VER_KEY = 'erzinger_standalone_seed_version';
 // Precisa ser exatamente a chave que src/lib/app-params.js lê: o AuthContext
 // só chama auth.me() quando appParams.token existe, e appParams é montado no
 // carregamento do módulo a partir dessa chave.
@@ -25,7 +26,10 @@ const TOKEN_KEY = 'base44_access_token';
 function loadDb() {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return JSON.parse(raw);
+    const ver = Number(localStorage.getItem(VER_KEY));
+    // Seed novo substitui os dados antigos — senão quem já abriu o arquivo
+    // continuaria vendo o conjunto anterior para sempre.
+    if (raw && ver === SEED_VERSION) return JSON.parse(raw);
   } catch {
     // localStorage indisponível ou conteúdo inválido: recomeça do seed
   }
@@ -37,6 +41,7 @@ function loadDb() {
 function saveDb(db) {
   try {
     localStorage.setItem(KEY, JSON.stringify(db));
+    localStorage.setItem(VER_KEY, String(SEED_VERSION));
   } catch {
     // cota cheia ou modo privado: segue só em memória
   }
