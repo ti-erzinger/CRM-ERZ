@@ -1,0 +1,20 @@
+{
+  "name": "Erzinger Flow — CRM, Engenharia & Marketing",
+  "short_name": "Erzinger Flow",
+  "description": "CRM comercial, Engenharia de Aplicação, Banco de Projetos e Configurações da Erzinger.",
+  "lang": "pt-BR",
+  "start_url": "/crm",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#006341",
+  "icons": [
+    {
+      "src": "/erzinger-icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
