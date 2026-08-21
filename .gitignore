@@ -36,3 +36,5 @@ data-dump/
 
 # dados do backend local de desenvolvimento
 dev-backend/data/
+
+dist-standalone

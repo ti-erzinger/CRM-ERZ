@@ -132,6 +132,12 @@ export default function localBackend() {
               }));
             }
 
+            if (req.method === 'PUT' && rest === 'bulk') {
+              const rows = JSON.parse((await readBody(req)).toString('utf8') || '[]');
+              if (!Array.isArray(rows)) return json(res, 400, { error: 'bulkUpdate espera um array' });
+              return json(res, 200, store.bulkUpdate(name, rows));
+            }
+
             if (req.method === 'POST' && rest === 'bulk') {
               const rows = JSON.parse((await readBody(req)).toString('utf8') || '[]');
               if (!Array.isArray(rows)) return json(res, 400, { error: 'bulk espera um array' });
