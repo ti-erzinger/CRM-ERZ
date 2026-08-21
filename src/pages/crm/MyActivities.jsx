@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { AtSign, Phone, AlertTriangle, ChevronRight, Inbox, CheckCircle2 } from "lucide-react";
+import { AtSign, Phone, AlertTriangle, ChevronRight, CheckCircle2 } from "lucide-react";
 import { base44 } from "@/api/base44Client";
 import { Spinner } from "@/components/shared";
 import { DEAL_STAGES, initials } from "@/lib/constants";

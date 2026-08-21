@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, Plus, Trash2, GripVertical, FolderKanban, CheckCircle2, Loader2 } from "lucide-react";
+import { ArrowLeft, Plus, Trash2, GripVertical, FolderKanban } from "lucide-react";
 import { base44 } from "@/api/base44Client";
 import { Spinner, Badge } from "@/components/shared";
 import Modal from "@/components/shared/Modal";

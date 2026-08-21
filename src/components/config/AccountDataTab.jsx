@@ -1,9 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { base44 } from "@/api/base44Client";
 import { useToast } from "@/components/ui/use-toast";
-import { PrimaryButton } from "@/components/shared/Form";
 import { Building2, Upload, Lock } from "lucide-react";
-import { formatCEP, formatCNPJ } from "@/lib/constants";
+import { formatCNPJ } from "@/lib/constants";
 
 export default function AccountDataTab({ isAdmin }) {
   const { toast } = useToast();

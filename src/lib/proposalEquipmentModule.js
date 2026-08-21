@@ -34,11 +34,12 @@ const resolveValue = (source, key, { specs = {}, line = {}, input = {} } = {}) =
 /**
  * Gera o bloco HTML completo de UM equipamento.
  *
- * @param {object} equipment  - ProjectEquipment record
- * @param {object} sheet      - EquipmentSheet record (da Ficha Técnica)
- * @param {object} line       - ProjectLine record da linha deste equipamento
- * @param {object} input      - ProjectInputData record do projeto
- * @param {string[]} optionalComponents - lista de componentes com custo separado
+ * @param {object} options
+ * @param {object} options.equipment - ProjectEquipment record
+ * @param {object} options.sheet     - EquipmentSheet record (da Ficha Técnica)
+ * @param {object} options.line      - ProjectLine record da linha deste equipamento
+ * @param {object} options.input     - ProjectInputData record do projeto
+ * @param {string[]} options.optionalComponents - lista de componentes com custo separado
  */
 export function buildEquipmentModuleHtml({ equipment, sheet, line = {}, input = {}, optionalComponents = [] }) {
   const name = equipment?.equipment_type || "EQUIPAMENTO";

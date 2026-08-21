@@ -3,7 +3,7 @@ import ErzingerMark from "@/components/ErzingerMark";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   Globe, Megaphone, Users, Briefcase, KanbanSquare, Building2,
-  LayoutDashboard, FolderKanban, Menu, X, ChevronRight, Sparkles, Settings, Inbox, CalendarClock, BarChart3, Archive, ClipboardList
+  LayoutDashboard, FolderKanban, Menu, X, Sparkles, Settings, Inbox, CalendarClock, BarChart3, Archive, ClipboardList
 } from "lucide-react";
 import useAppProfile from "@/hooks/useAppProfile";
 
