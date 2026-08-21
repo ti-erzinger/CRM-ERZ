@@ -8,6 +8,10 @@ import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import ScrollToTop from './components/ScrollToTop';
 import ProtectedRoute from '@/components/ProtectedRoute';
 import OAuthConsent from '@/pages/OAuthConsent';
+import Login from '@/pages/Login';
+import Register from '@/pages/Register';
+import ForgotPassword from '@/pages/ForgotPassword';
+import ResetPassword from '@/pages/ResetPassword';
 import Layout from '@/components/Layout';
 import MarketingLayout from '@/components/marketing/MarketingLayout';
 // Marketing
@@ -62,6 +66,12 @@ const AuthenticatedApp = () => {
         <Route path="/solucoes" element={<Solutions />} />
         <Route path="/contato" element={<Contact />} />
       </Route>
+
+      {/* Autenticação — público, fora do ProtectedRoute */}
+      <Route path="/login" element={<Login />} />
+      <Route path="/register" element={<Register />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
 
       {/* OAuth MCP — consentimento (fora do ProtectedRoute) */}
       <Route path="/oauth/consent" element={<OAuthConsent />} />
